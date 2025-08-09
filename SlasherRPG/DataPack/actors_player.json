@@ -1,0 +1,10 @@
+{
+  "id": "p1",
+  "name": "Senior",
+  "isPlayer": true,
+  "hp": 8,
+  "maxHP": 8,
+  "stats": { "nerve": 6, "agility": 6, "wits": 5, "grit": 8 },
+  "moves": ["holdBreath", "throwBottle", "hallPass"]
+}
+
