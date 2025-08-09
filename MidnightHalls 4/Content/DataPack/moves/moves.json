@@ -1,0 +1,37 @@
+[
+  {
+    "id": "holdBreath",
+    "name": "Hold Breath",
+    "description": "Hide for 1 turn. Clear Breathing Hard."
+  },
+  {
+    "id": "throwBottle",
+    "name": "Throw Bottle",
+    "description": "Redirect the killer next turn; chance to Trip."
+  },
+  {
+    "id": "hallPass",
+    "name": "Hall Pass",
+    "description": "Dash to cover. Gain Breathing Hard."
+  },
+  {
+    "id": "taunt",
+    "name": "Taunt",
+    "description": "Rattle the survivor; apply Panic chance."
+  },
+  {
+    "id": "lunge",
+    "name": "Lunge",
+    "description": "Close distance and strike."
+  },
+  {
+    "id": "improvTrap",
+    "name": "Improvised Trap",
+    "description": "Lay a quick trap; the killer trips next turn."
+  },
+  {
+    "id": "blindingSpray",
+    "name": "Blinding Spray",
+    "description": "Spray extinguisher cloud; the killer loses accuracy this turn."
+  }
+]

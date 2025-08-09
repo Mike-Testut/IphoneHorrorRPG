@@ -1,9 +1,0 @@
-{
-  "id": "k1",
-  "name": "Homecoming Killer",
-  "isPlayer": false,
-  "hp": 10,
-  "maxHP": 10,
-  "stats": { "nerve": 8, "agility": 5, "wits": 3, "grit": 10 },
-  "moves": ["taunt", "lunge"]
-}
