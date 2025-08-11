@@ -1,0 +1,1 @@
+# Midnight Halls\n\nStoryboard-free SpriteKit scaffold with cinematic encounters and a camera-anchored tip panel.

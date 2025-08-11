@@ -2,56 +2,56 @@
   "images": [
     {
       "idiom": "iphone",
-      "scale": "2x",
       "size": "20x20",
+      "scale": "2x",
       "filename": "AppIcon_iphone_40.png"
     },
     {
       "idiom": "iphone",
-      "scale": "3x",
       "size": "20x20",
+      "scale": "3x",
       "filename": "AppIcon_iphone_60.png"
     },
     {
       "idiom": "iphone",
-      "scale": "2x",
       "size": "29x29",
+      "scale": "2x",
       "filename": "AppIcon_iphone_58.png"
     },
     {
       "idiom": "iphone",
-      "scale": "3x",
       "size": "29x29",
+      "scale": "3x",
       "filename": "AppIcon_iphone_87.png"
     },
     {
       "idiom": "iphone",
-      "scale": "2x",
       "size": "40x40",
+      "scale": "2x",
       "filename": "AppIcon_iphone_80.png"
     },
     {
       "idiom": "iphone",
-      "scale": "3x",
       "size": "40x40",
-      "filename": "AppIcon_iphone_120.png"
-    },
-    {
-      "idiom": "iphone",
-      "scale": "2x",
-      "size": "60x60",
-      "filename": "AppIcon_iphone_120.png"
-    },
-    {
-      "idiom": "iphone",
       "scale": "3x",
+      "filename": "AppIcon_iphone_120.png"
+    },
+    {
+      "idiom": "iphone",
       "size": "60x60",
+      "scale": "2x",
+      "filename": "AppIcon_iphone_120.png"
+    },
+    {
+      "idiom": "iphone",
+      "size": "60x60",
+      "scale": "3x",
       "filename": "AppIcon_iphone_180.png"
     },
     {
       "idiom": "ios-marketing",
-      "scale": "1x",
       "size": "1024x1024",
+      "scale": "1x",
       "filename": "AppIcon_ios-marketing_1024.png"
     }
   ],

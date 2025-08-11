@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		E538DC172E47B8B20053AA23 /* SlasherRPG.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SlasherRPG.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E538DE9D2E4986A40053AA23 /* SlasherRPG.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = SlasherRPG.app; path = "/Users/michaeltestut/Documents/Coding/iOS/SlasherRPG/build/Debug-iphoneos/SlasherRPG.app"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		E538DD002E4810AB0053AA23 /* MidnightHalls 4 */ = {
+		E538DEB72E4986B90053AA23 /* MidnightHalls */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "MidnightHalls 4";
+			path = MidnightHalls;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,17 +32,8 @@
 		E538DC0E2E47B8B20053AA23 = {
 			isa = PBXGroup;
 			children = (
-				E538DD002E4810AB0053AA23 /* MidnightHalls 4 */,
-				E538DC182E47B8B20053AA23 /* Products */,
+				E538DEB72E4986B90053AA23 /* MidnightHalls */,
 			);
-			sourceTree = "<group>";
-		};
-		E538DC182E47B8B20053AA23 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				E538DC172E47B8B20053AA23 /* SlasherRPG.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -61,13 +52,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				E538DD002E4810AB0053AA23 /* MidnightHalls 4 */,
+				E538DEB72E4986B90053AA23 /* MidnightHalls */,
 			);
 			name = SlasherRPG;
 			packageProductDependencies = (
 			);
 			productName = SlasherRPG;
-			productReference = E538DC172E47B8B20053AA23 /* SlasherRPG.app */;
+			productReference = E538DE9D2E4986A40053AA23 /* SlasherRPG.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -95,7 +86,7 @@
 			mainGroup = E538DC0E2E47B8B20053AA23;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = E538DC182E47B8B20053AA23 /* Products */;
+			productRefGroup = E538DC0E2E47B8B20053AA23;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
